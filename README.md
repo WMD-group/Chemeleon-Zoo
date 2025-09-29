@@ -5,7 +5,7 @@
 
 **Chemeleon Zoo** is a central directory for the family of Chemeleon generative models, developed for crystal structure and materials design tasks.  It provides links and documentation to individual repositories, covering text-guided generation, de novo structure generation, and crystal structure prediction.
 
-The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part of the [Materials Design Group]()  
+The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part of the [Materials Design Group](https://github.com/WMD-group) at Imperial College London. 
 
 # Models in the Zoo
 
