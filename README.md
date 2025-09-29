@@ -2,22 +2,12 @@
 
 <h1> 🦎 Chemeleon Zoo </h1>
 
-<p>
-  <strong>A collection of generative AI models for materials design</strong>
-</p>
-
 <img src="./chemeleons.png" height="240" alt="Chemeleons illustration">
 
 </div>
 
----
-
-# Overview
-
-**Chemeleon Zoo** is a central directory for the family of Chemeleon generative models, developed for crystal structure and materials design tasks.  
-It provides links and documentation to individual repositories, covering text-guided generation, de novo structure generation, and crystal structure prediction.
-
----
+**Chemeleon Zoo** is a central directory for the family of Chemeleon generative models, developed for crystal structure and materials design tasks.  It provides links and documentation to individual repositories, covering text-guided generation, de novo structure generation, and crystal structure prediction.
+The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part of the [Materials Design Group]()  
 
 # Models in the Zoo
 
@@ -33,8 +23,6 @@ It supports:
 Reference:  
 Park *et al.*, *Nat. Commun.* **16**, 1–14 (2025). [DOI](https://doi.org/10.1038/s41467-025-59636-y)
 
----
-
 ## 🦎 Chemeleon-DNG: De Novo Generation & Crystal Structure Prediction
 [**Repo → chemeleon-dng**](https://github.com/hspark1212/chemeleon-dng)
 
@@ -44,8 +32,6 @@ Implements models for:
 
 Trained on **mp-20** and **alex_mp_20** datasets, using reduced diffusion steps for efficient inference.  
 Includes benchmarks with >10,000 generated structures.
-
----
 
 # Citation
 
