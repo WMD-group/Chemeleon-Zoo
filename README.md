@@ -1,12 +1,10 @@
 <div align="center">
-
 <h1> 🦎 Chemeleon Zoo </h1>
-
 <img src="./chemeleons.png" height="240" alt="Chemeleons illustration">
-
 </div>
 
 **Chemeleon Zoo** is a central directory for the family of Chemeleon generative models, developed for crystal structure and materials design tasks.  It provides links and documentation to individual repositories, covering text-guided generation, de novo structure generation, and crystal structure prediction.
+
 The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part of the [Materials Design Group]()  
 
 # Models in the Zoo
