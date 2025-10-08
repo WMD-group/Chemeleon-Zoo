@@ -11,7 +11,7 @@ The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part o
 ## 🦎 Chemeleon: Text-Guided Diffusion Model
 [**Repo → chemeleon**](https://github.com/hspark1212/chemeleon)
 
-A denoising diffusion model that generates **crystal structures directly from text prompts**.  
+The original denoising diffusion model that generates **crystal structures directly from text prompts**.  
 It supports:
 - Text-guided generation (e.g., “orthorhombic LiMnO₄”).
 - Composition-based generation.
@@ -28,7 +28,7 @@ Implements models for:
 - **CSP (Crystal Structure Prediction):** generate candidate structures consistent with known compositions.
 
 Trained on **mp-20** and **alex_mp_20** datasets, using reduced diffusion steps for efficient inference.  
-Includes benchmarks with >10,000 generated structures.
+Includes benchmarks with >10,000 generated structures. As simple as `pip install chemeleon-dng`.
 
 # Citation
 
