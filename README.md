@@ -8,17 +8,13 @@ The lead developer is [Dr Hyunsoo Park](https://github.com/hspark1212) as part o
 
 # Models in the Zoo
 
-## 🦎 Chemeleon: Text-Guided Diffusion Model
-[**Repo → chemeleon**](https://github.com/hspark1212/chemeleon)
+## 🦎🦎 Chemeleon2: Reinforcement Learning for Guided Generation
+[**Repo → chemeleon2**](https://github.com/hspark1212/chemeleon2)
 
-The original denoising diffusion model that generates **crystal structures directly from text prompts**.  
-It supports:
-- Text-guided generation (e.g., “orthorhombic LiMnO₄”).
-- Composition-based generation.
-- Chemical system navigation.
-
-Reference:  
-Park *et al.*, *Nat. Commun.* **16**, 4379 (2025). [DOI](https://doi.org/10.1038/s41467-025-59636-y)
+A reinforcement learning (RL) framework for latent diffusion models with:
+- Three-stage pipeline: VAE encoding, LDM sampling, and RL fine-tuning.
+- Allows the generative model to be guided by specific reward functions.
+- Trained on **mp-20** and **alex_mp_20** datasets.
 
 ## 🦎 Chemeleon-DNG: De Novo Generation & Crystal Structure Prediction
 [**Repo → chemeleon-dng**](https://github.com/hspark1212/chemeleon-dng)
@@ -30,12 +26,21 @@ Implements models for:
 Trained on **mp-20** and **alex_mp_20** datasets, using reduced diffusion steps for efficient inference.  
 Includes benchmarks with >10,000 generated structures. As simple as `pip install chemeleon-dng`.
 
+## 🦎 Chemeleon: Text-Guided Diffusion Model
+[**Repo → chemeleon**](https://github.com/hspark1212/chemeleon)
+
+The original denoising diffusion model that generates **crystal structures directly from text prompts**.  
+It supports:
+- Text-guided generation (e.g., “orthorhombic LiMnO₄”).
+- Composition-based generation.
+- Chemical system navigation.
+
 # Citation
 
-If you use any of the models in this collection, please cite the following work:
+If you use the models in this collection, please cite the following work:
 
 ```bibtex
-@article{park2025exploration,
+@article{park2025chemeleon1,
   title={Exploration of crystal chemical space using text-guided generative artificial intelligence},
   author={Park, Hyunsoo and Onwuli, Anthony and Walsh, Aron},
   journal={Nature Communications},
@@ -43,4 +48,12 @@ If you use any of the models in this collection, please cite the following work:
   pages={4379},
   year={2025},
   publisher={Nature Publishing Group}
+}
+
+@article{park2025chemeleon2,
+  title={Guiding Generative Models to Uncover Diverse and Novel Crystals via Reinforcement Learning},
+  author={Park, Hyunsoo and Walsh, Aron},
+  journal={arXiv},
+  year={2025},
+  url={https://arxiv.org/abs/2511.07158}
 }
